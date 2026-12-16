@@ -1,0 +1,164 @@
+@import "tailwindcss" source("./");
+@import "./styles/header.css";
+@import "./styles/board.css";
+@import "./styles/controls.css";
+@import "./styles/dialogs.css";
+@import "./styles/responsive.css";
+
+@font-face {
+  font-family: Peyda;
+  src: url("./assets/fonts/Peyda-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Peyda;
+  src: url("./assets/fonts/Peyda-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Peyda;
+  src: url("./assets/fonts/Peyda-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Peyda;
+  src: url("./assets/fonts/Peyda-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Peyda;
+  src: url("./assets/fonts/Peyda-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+:root {
+  --base: #0d0e12;
+  --lane: #141519;
+  --card: #1e1f25;
+  --popup: #1c1d24;
+  --line: #ffffff15;
+  --strong-line: #ffffff26;
+  --hover: #ffffff0b;
+  --ink: #f6f6fb;
+  --soft: #cacbd6;
+  --muted: #a6a8b8;
+  --accent: #f1f3f8;
+  --purple: #e2e6ef;
+  --green: #61ddb2;
+  --danger: #ff959c;
+  --gold: #ffcb75;
+  --radius: 0.75rem;
+  --gutter: clamp(1.75rem, 4.45vw, 5.75rem);
+  --lane-gap: clamp(0.875rem, 1.35vw, 1.5rem);
+  --content: 103.75rem;
+  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --shadow: 0 1.125rem 3.25rem #0006, 0 2px 0.4375rem #0004, inset 0 1px #ffffff07;
+  color-scheme: dark;
+  background: var(--base);
+  color: var(--ink);
+  font-family: Peyda, Tahoma, system-ui, sans-serif;
+  font-size: clamp(100%, min(0.84vw, 1.55vh), 175%);
+  font-weight: 500;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff24 transparent;
+  }
+  body {
+    margin: 0;
+  }
+  button,
+  [role="menuitem"],
+  [role="option"] {
+    cursor: pointer;
+    user-select: none;
+    touch-action: manipulation;
+    transition:
+      color 0.17s ease,
+      background 0.17s ease,
+      border-color 0.17s ease,
+      box-shadow 0.17s ease,
+      scale 0.15s var(--ease);
+  }
+  button:disabled,
+  [data-disabled] {
+    cursor: default;
+    opacity: 0.46;
+  }
+  button:active:not(:disabled, .card-open, .card-grip) {
+    scale: 0.97;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  input,
+  textarea {
+    min-width: 0;
+    caret-color: var(--accent);
+    color: var(--ink);
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--muted);
+    opacity: 0.92;
+  }
+  svg {
+    flex-shrink: 0;
+    width: 1.125rem;
+    height: 1.125rem;
+    stroke-width: 1.8;
+  }
+  ::selection {
+    color: #0d0e12;
+    background: #f1f3f8;
+  }
+  kbd {
+    display: inline-flex;
+    align-items: center;
+    color: var(--soft);
+    font:
+      500 0.6875rem/1.5 ui-monospace,
+      "Liberation Mono",
+      monospace;
+    border-radius: 5px;
+    padding: 2px 0.375rem;
+    border: 1px solid var(--line);
+    background: #ffffff08;
+    white-space: nowrap;
+  }
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.4375rem);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(5px) scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

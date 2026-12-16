@@ -1,0 +1,895 @@
+@media (min-width: 2240px) {
+  .mountain {
+    mask-image: linear-gradient(90deg, transparent, black 20%, black 72%, transparent);
+  }
+  .moon {
+    left: calc(50% - 25.625rem);
+  }
+  .heading {
+    height: 15.3125rem;
+  }
+}
+
+@media (min-width: 1600px) and (min-height: 1040px) {
+  .lane-head {
+    min-height: 3.875rem;
+  }
+  .card-content {
+    padding: 0.5rem 0.5625rem 3px;
+  }
+  .task-title {
+    font-size: 1.125rem;
+  }
+  .summary {
+    font-size: 0.9375rem;
+  }
+  .task-meta,
+  .tag {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 1220px) {
+  html:root {
+    --gutter: 1.75rem;
+    --lane-gap: 0.875rem;
+  }
+  .lane {
+    min-width: 18.4375rem;
+  }
+  .tools {
+    gap: 4px;
+  }
+  .toolbar {
+    gap: 0.75rem;
+  }
+  .lane-head {
+    gap: 0.4375rem;
+    padding-inline: 0.875rem 0.4375rem;
+  }
+  .lane-head h2 {
+    font-size: 1rem;
+  }
+  .task-meta {
+    gap: 0.6875rem;
+  }
+  .step-line {
+    width: 1.875rem;
+  }
+  .tag {
+    max-width: 9.6875rem;
+  }
+  .board-name h1 {
+    font-size: 1.9375rem;
+  }
+}
+
+@media (max-height: 1010px) {
+  .toolbar {
+    padding-block: 0.5rem 1.0625rem;
+  }
+  .lane-head {
+    min-height: 3.25rem;
+  }
+  .lane-items {
+    gap: 0.5625rem;
+  }
+  .card-face {
+    padding-bottom: 0.375rem;
+  }
+  .card-content {
+    padding-top: 3px;
+  }
+  .task-title {
+    margin-top: 0.4375rem;
+  }
+  .task-meta {
+    margin-top: 0.4375rem;
+    min-height: 1.75rem;
+  }
+  .task-meta .complete-button,
+  .task-meta .checklist-summary {
+    min-height: 1.75rem;
+    height: 1.75rem;
+  }
+  .card-face {
+    --art-height: clamp(4.875rem, 6.5vw, 5.75rem);
+  }
+  .card-face > .artwork {
+    margin-bottom: 0.4375rem;
+  }
+  .canvas {
+    padding-bottom: 1rem;
+  }
+}
+@media (max-height: 892px) {
+  .navbar {
+    height: 3.75rem;
+  }
+  .heading {
+    height: 8.125rem;
+    padding-top: 0.5rem;
+  }
+  .toolbar {
+    padding: 5px 0 0.8125rem;
+  }
+  .card-face {
+    --art-height: 4.5625rem;
+  }
+  .card-face > .artwork {
+    margin-bottom: 4px;
+  }
+  .lane-head {
+    min-height: 2.875rem;
+  }
+  .lane-items {
+    gap: 0.5625rem;
+  }
+  .card-content {
+    padding-inline: 4px;
+  }
+  .card-face {
+    padding: 0.5rem 0.5625rem 0.375rem;
+  }
+  .task-meta {
+    margin-top: 4px;
+  }
+  .summary {
+    margin-top: 2px;
+    line-height: 1.5;
+  }
+  .task-title {
+    margin-top: 0.375rem;
+    font-size: 1rem;
+  }
+  .canvas {
+    padding-bottom: 0.75rem;
+  }
+}
+@media (max-width: 990px) {
+  html:root {
+    --gutter: 1.25rem;
+  }
+  .search-box {
+    min-width: 12.875rem;
+  }
+  .nav-divider {
+    margin-inline: 1rem;
+  }
+  .nav-actions {
+    gap: 0.5rem;
+  }
+  .nav-settings::before {
+    right: -4px;
+  }
+  .tools .create {
+    margin-inline-start: 4px;
+  }
+  .toolbar .tool {
+    padding-inline: 0.625rem;
+  }
+  .toolbar .new-column,
+  .toolbar .tools-divider {
+    display: none;
+  }
+  .lane {
+    min-width: 16.375rem;
+  }
+  .lane-items {
+    padding-inline: 0.5rem;
+  }
+  .task-meta {
+    gap: 0.625rem;
+  }
+  .step-line {
+    display: none;
+  }
+  .board-name h1 {
+    font-size: 1.8125rem;
+  }
+  .heading {
+    gap: 0.375rem;
+  }
+  .progress-line {
+    gap: 0.5rem;
+    font-size: 0.875rem;
+  }
+  .progress {
+    width: 5rem;
+  }
+  .list-row {
+    gap: 0.5rem;
+  }
+  .moon {
+    left: 21%;
+  }
+}
+@media (max-width: 847px) {
+  .lane {
+    flex-basis: calc((100% - var(--lane-gap)) / 2);
+    min-width: 0;
+  }
+  .nav-divider,
+  .date,
+  .search-box kbd {
+    display: none;
+  }
+  .search-box span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  .search-box {
+    min-width: 0;
+    border-color: transparent;
+    background: none;
+    padding: 0;
+    width: 2.625rem;
+    justify-content: center;
+  }
+  .search-box svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+  .toolbar .tool span {
+    display: none;
+  }
+  .tools .tool {
+    width: 2.625rem;
+    height: 2.625rem;
+  }
+  .tool b {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 0.6875rem;
+    line-height: 1.0625rem;
+    height: 1rem;
+    width: 1rem;
+  }
+  .menu-note {
+    font-size: 0.875rem;
+  }
+  .list-row {
+    grid-template-columns:
+      2rem minmax(0, 1fr) minmax(4.625rem, 15%) minmax(3.625rem, 12%) minmax(5.125rem, 12%)
+      1rem;
+  }
+}
+
+@media (max-width: 650px) {
+  html:root {
+    --gutter: 0.9375rem;
+  }
+  .navbar {
+    height: 3.75rem;
+  }
+  .brand {
+    font-size: 1.25rem;
+    gap: 0.375rem;
+  }
+  .brand .logo {
+    width: 1.9375rem;
+    height: 1.875rem;
+  }
+  .nav-actions {
+    gap: 2px;
+    margin-inline-end: -0.5rem;
+  }
+  .nav-actions > button {
+    width: 2.6875rem;
+    height: 2.75rem;
+    padding: 0;
+    justify-content: center;
+    color: var(--soft);
+  }
+  .nav-actions .focus-control.active {
+    width: auto;
+    padding-inline: 0.5rem;
+    height: 2.375rem;
+  }
+  .nav-settings::before,
+  .focus-control span {
+    display: none;
+  }
+  .focus-control svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+  .heading {
+    height: 8.5625rem;
+    padding-top: 1.3125rem;
+    gap: 0.4375rem;
+  }
+  .plain .heading {
+    height: 5.75rem;
+    padding-top: 4px;
+  }
+  .mountain {
+    min-width: 49.375rem;
+    left: 20%;
+    right: auto;
+    transform: translate(-42%, -39%);
+    height: 16.5rem;
+    top: 54%;
+    animation: none;
+  }
+  .night-sky::after {
+    background:
+      linear-gradient(0deg, var(--base), #0e0d14a1 23%, transparent 55%),
+      linear-gradient(270deg, #0c0c14cf 0%, #0c0c1475 49%, transparent 77%);
+  }
+  .stars {
+    top: 10%;
+  }
+  .moon {
+    left: 39%;
+    top: 35%;
+    height: 1.1875rem;
+    width: 1.1875rem;
+  }
+  .board-name {
+    max-width: 100%;
+    gap: 2px;
+  }
+  .board-name h1 {
+    font-size: 1.625rem;
+  }
+  .board-name .rename {
+    width: 2.25rem;
+    height: 2.5rem;
+  }
+  .board-name .rename svg {
+    width: 0.9375rem;
+    height: 0.9375rem;
+  }
+  .progress-line {
+    font-size: 0.8125rem;
+    gap: 0.5625rem;
+  }
+  .progress {
+    height: 4px;
+    width: 4.5rem;
+  }
+  .toolbar {
+    gap: 0.375rem;
+    padding-block: 0.375rem 0.625rem;
+  }
+  .view-switch {
+    gap: 2px;
+    padding: 3px;
+  }
+  .view-switch button {
+    height: 2.1875rem;
+    width: 2.75rem;
+    padding: 0;
+    font-size: 0;
+    gap: 0;
+  }
+  .view-switch button::after {
+    position: absolute;
+    content: "";
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  .view-switch button svg {
+    width: 1.1875rem;
+    height: 1.1875rem;
+  }
+  .tools {
+    gap: 0;
+  }
+  .tools .create {
+    font-size: 0.875rem;
+    height: 2.625rem;
+    padding-inline: 0.8125rem 1rem;
+    gap: 0.375rem;
+  }
+  .tools .tool {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  .lane-nav,
+  .lane-nav .lane-actions {
+    display: flex;
+  }
+  .lane-nav {
+    gap: 4px;
+    margin-bottom: 0.5rem;
+  }
+  .lane-tabs button {
+    gap: 5px;
+    font-size: 0.8125rem;
+    padding-inline: 4px;
+  }
+  .lane-tabs .truncate {
+    max-width: 6.125rem;
+  }
+  .lane-tabs .column-mark {
+    display: none;
+  }
+  .lane-nav .icon-button {
+    width: 2.5rem;
+  }
+  .lane-nav .icon-button svg {
+    height: 1.3125rem;
+    width: 1.3125rem;
+  }
+  .lane-nav [aria-pressed="true"] .count {
+    background: #ffffff24;
+    color: #ffffff;
+  }
+  [data-view="board"] .lane-head {
+    display: none;
+  }
+  [data-view="board"] .lane {
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  [data-view="board"] .lane-items {
+    padding: 3px;
+  }
+  [data-view="board"] .drop-target {
+    background: #ffffff10;
+    border-radius: 0.75rem;
+  }
+  .lane-tabs .count {
+    line-height: 1.125rem;
+    min-width: 1.125rem;
+    padding-inline: 4px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+  }
+  .lane-tabs button[aria-pressed="true"] {
+    color: var(--ink);
+  }
+  .lane-tabs button[aria-pressed="true"]::after {
+    content: "";
+    position: absolute;
+    inset-inline: 5px;
+    bottom: 0;
+    height: 2px;
+    border-radius: 0.5rem;
+    background: var(--accent);
+  }
+  .canvas {
+    padding-bottom: max(0.625rem, env(safe-area-inset-bottom));
+  }
+  [data-view="board"] .canvas-scroll {
+    gap: 0;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  [data-dragging] .canvas-scroll {
+    scroll-snap-type: none;
+  }
+  .lane {
+    min-width: 100%;
+    max-width: none;
+    scroll-snap-align: start;
+    border-radius: 0.9375rem;
+  }
+  .lane-head {
+    min-height: 3.1875rem;
+    padding-inline: 1rem 5px;
+    gap: 0.5rem;
+  }
+  .lane-head h2 {
+    font-size: 1rem;
+  }
+  .lane-actions .icon-button {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  .lane-actions svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+  .lane-items {
+    padding-inline: 0.5625rem;
+    gap: 0.625rem;
+  }
+  .card-face {
+    padding: 0.5625rem 0.5625rem 0.4375rem;
+  }
+  .card-content {
+    padding: 3px 5px 0;
+  }
+  .task-title {
+    font-size: 1.03125rem;
+    margin-top: 0.5rem;
+  }
+  .summary {
+    font-size: 0.875rem;
+  }
+  .task-meta {
+    gap: 0.8125rem;
+  }
+  .step-line {
+    display: inline-block;
+    width: 2.25rem;
+  }
+  .task-card,
+  .moving {
+    --cover-size: clamp(4.75rem, 22vw, 6.5625rem);
+  }
+  .card-face > .artwork {
+    height: var(--cover-size);
+  }
+  .list-row {
+    grid-template-columns: 2.125rem auto auto minmax(0, 1fr) 1.125rem;
+    grid-template-rows: auto auto;
+    padding: 0.5625rem 0.6875rem;
+    gap: 3px 0.75rem;
+  }
+  .list-row h3 {
+    grid-column: 2 / 5;
+    font-size: 0.9375rem;
+  }
+  .list-row .complete-button {
+    grid-row: 1 / 3;
+    width: 2.25rem;
+  }
+  .list-row > span:first-of-type {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .list-row > span:first-of-type .tag {
+    max-width: 5.4375rem;
+  }
+  .list-row > span:nth-of-type(2) {
+    grid-column: 3;
+    grid-row: 2;
+  }
+  .list-row > span:nth-of-type(3) {
+    grid-column: 4 / 6;
+    grid-row: 2;
+  }
+  .list-row .due {
+    font-size: 0.75rem;
+  }
+  .list-row .step-line {
+    display: none;
+  }
+  .list-row .priority {
+    grid-column: 5;
+    grid-row: 1;
+  }
+  .composer input,
+  .modal input,
+  .modal textarea,
+  .new-label input {
+    font-size: 1rem;
+  }
+  .notice-region {
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  .notice {
+    gap: 0.375rem;
+    padding-inline: 0.75rem 4px;
+  }
+  .notice .btn {
+    padding: 0 4px;
+  }
+}
+
+@media (pointer: coarse), (max-width: 650px) {
+  .card-grip {
+    opacity: 1;
+    width: 2.75rem;
+    height: 2.75rem;
+    left: 1.6875rem;
+    top: 2px;
+  }
+  .task-card:has(.artwork) .card-grip {
+    width: 2.75rem;
+    height: 2.75rem;
+    top: var(--cover-size, 0.75rem);
+    left: 0.75rem;
+  }
+  .complete-button::after,
+  .checklist-summary::after,
+  .icon-button::after {
+    content: "";
+    position: absolute;
+    width: max(2.75rem, 100%);
+    height: 2.75rem;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .lane-actions .icon-button,
+  .icon-button {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  .actions [role="menuitem"],
+  .add-task,
+  .btn,
+  .field-button,
+  .composer .btn {
+    min-height: 2.75rem;
+  }
+  .quick-tokens button,
+  .filter-picker fieldset button,
+  .label-picker [aria-pressed] {
+    min-height: 2.75rem;
+  }
+}
+@media (max-width: 650px) {
+  .task-card:has(.artwork) .card-grip {
+    top: calc(var(--cover-size) + 0.5625rem);
+    left: 1.6875rem;
+    background: transparent;
+    color: var(--muted);
+  }
+  .lane-tabs .count {
+    font-size: 0.8125rem;
+  }
+}
+@media (max-height: 700px) {
+  .heading {
+    height: 6.3125rem;
+    gap: 4px;
+    padding-top: 0.375rem;
+  }
+  .navbar {
+    height: 3.3125rem;
+  }
+  .board-name h1 {
+    font-size: 1.5625rem;
+  }
+  .moon {
+    top: 40%;
+  }
+  .mountain {
+    top: 56%;
+  }
+  .toolbar {
+    padding: 3px 0 0.5rem;
+  }
+  .lane-tabs {
+    margin-bottom: 5px;
+  }
+  .active-filters {
+    padding-bottom: 5px;
+  }
+}
+/* Keep all three seed columns readable on classroom projectors. */
+@media (min-width: 848px) and (max-height: 800px) {
+  .navbar {
+    height: 3.5rem;
+  }
+  .heading {
+    height: 7rem;
+  }
+  .toolbar {
+    padding-block: 3px 0.625rem;
+  }
+  .lane-head {
+    min-height: 2.75rem;
+  }
+  .lane-items {
+    gap: 0.5rem;
+  }
+  .card-face {
+    --art-height: 4.25rem;
+    padding-block: 0.4375rem 4px;
+  }
+  .task-title {
+    margin-top: 4px;
+  }
+  .task-meta,
+  .task-meta .complete-button,
+  .task-meta .checklist-summary {
+    min-height: 1.625rem;
+    height: 1.625rem;
+  }
+}
+@media (min-width: 848px) and (max-height: 747px) {
+  .navbar {
+    height: 3.25rem;
+  }
+  .heading {
+    height: 6.25rem;
+    gap: 4px;
+  }
+  .toolbar {
+    padding-bottom: 0.5rem;
+  }
+  .card-face {
+    --art-height: 4rem;
+  }
+  .task-title {
+    line-height: 1.45;
+  }
+  .add-task {
+    min-height: 2.125rem;
+  }
+  .canvas {
+    padding-bottom: 0.5rem;
+  }
+}
+@media (max-height: 540px) {
+  .heading,
+  .plain .heading {
+    display: none;
+  }
+  .night-sky {
+    display: none;
+  }
+  .navbar {
+    height: 2.875rem;
+  }
+  .toolbar {
+    padding: 4px 0;
+  }
+  .lane-tabs button {
+    min-height: 2.25rem;
+  }
+  .lane-head {
+    min-height: 2.5rem;
+  }
+  .lane-head .icon-button {
+    height: 2.375rem;
+  }
+  .canvas {
+    padding-bottom: 2px;
+  }
+}
+
+@media (max-height: 760px) {
+  .modal.palette {
+    margin-top: 0;
+    align-self: center;
+  }
+}
+@media (pointer: coarse) {
+  .calendar {
+    width: 21.25rem;
+    padding-inline: 0.5rem;
+  }
+  .calendar-grid button,
+  .calendar-footer button {
+    min-height: 2.75rem;
+  }
+  .step .icon-button,
+  .step button[role="checkbox"] {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+  .lengths button {
+    height: 2.75rem;
+  }
+}
+@media (max-width: 650px) {
+  .modal-viewport {
+    padding: 0;
+    place-items: end center;
+  }
+  .modal,
+  .modal.small,
+  .modal.focus-modal,
+  .modal.palette {
+    width: 100%;
+    max-width: none;
+    max-height: calc(100dvh - 0.875rem);
+    border-radius: 1.125rem 1.125rem 0 0;
+    border-bottom: none;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .modal.palette {
+    align-self: end;
+    margin-top: 0;
+  }
+  .modal-head {
+    padding: 0.5rem 1.0625rem 0.5rem 0.5625rem;
+  }
+  .modal-body {
+    padding: 1.0625rem;
+  }
+  .modal-actions {
+    padding: 0.6875rem 1.0625rem;
+  }
+  .modal-actions .btn {
+    padding-inline: 0.75rem;
+  }
+  .confirm-actions {
+    flex-wrap: wrap;
+  }
+  .confirm-actions p {
+    width: 100%;
+  }
+  .field-grid {
+    gap: 0.8125rem 0.625rem;
+    margin-block: 0.75rem 1rem;
+  }
+  .field-button {
+    padding: 0.375rem 0.625rem;
+    gap: 0.375rem;
+    font-size: 0.875rem;
+  }
+  .field-button .tag {
+    max-width: 100%;
+  }
+  .editor-body > .artwork {
+    height: 5.375rem;
+  }
+  .steps-title {
+    gap: 0.375rem;
+    font-size: 0.875rem;
+  }
+  .steps-title .cover-button {
+    padding-inline: 0.375rem;
+    gap: 5px;
+  }
+  .step input {
+    min-height: 2.75rem;
+  }
+  .clock-scene {
+    margin-inline: -1.0625rem;
+  }
+  .focus-body {
+    padding-top: 0;
+  }
+  .lengths {
+    gap: 2px;
+  }
+  .lengths button {
+    padding-inline: 1.0625rem;
+  }
+  .palette-foot {
+    display: none;
+  }
+  .palette-results {
+    max-height: 56dvh;
+  }
+  .modal-close-only button {
+    top: 0.5625rem;
+  }
+  .shortcut-list {
+    gap: 0.75rem;
+  }
+}
+@media (max-height: 460px) {
+  .modal-head {
+    padding-block: 2px;
+  }
+  .modal-body,
+  .modal-actions {
+    padding-block: 0.5rem;
+  }
+  .modal.palette {
+    max-height: calc(100dvh - 1.5rem);
+  }
+  .drag-guide {
+    display: none;
+  }
+  .palette-foot {
+    display: none;
+  }
+}
+
+/* The on-screen keyboard can reduce the visual viewport without resizing the layout. */
+html[data-keyboard] .workspace:not([inert]) {
+  height: var(--screen-height);
+  margin-top: var(--screen-offset);
+}
+html[data-keyboard] .workspace:not([inert]) .masthead {
+  display: none;
+}
+html[data-keyboard] .modal-viewport {
+  top: var(--screen-offset);
+  height: var(--screen-height);
+  bottom: auto;
+}
+html[data-keyboard] .modal {
+  max-height: calc(var(--screen-height) - 1rem);
+}
+html[data-keyboard] .palette-results {
+  max-height: calc(var(--screen-height) - 8rem);
+}
